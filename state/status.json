@@ -1,8 +1,8 @@
 {
   "798": {
-    "details": "Service is temporarily suspended due to weather conditions",
+    "details": "The ferry is in regular service",
     "name": "Glenora Ferry Service (Adolphustown - Glenora)",
     "return_time": null,
-    "status": "Not In Service"
+    "status": "In Service"
   }
 }
